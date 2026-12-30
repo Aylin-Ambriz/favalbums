@@ -65,6 +65,8 @@
 
     /* ── Album card ── */
     .album {
+      color: inherit;
+      text-decoration: none;
       display: flex;
       flex-direction: column;
       gap: 0.6rem;
@@ -79,6 +81,8 @@
       background: var(--rose);
       transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
+
+    .album:focus-visible { outline: 2px solid var(--ink-light); outline-offset: 4px; }
 
     .album:hover .album-cover {
       transform: translateY(-4px);
@@ -130,6 +134,10 @@
     cover  — path to the image (put the file in the
               "albumpics/" folder next to this index.html)
               OR a full URL to an image online
+  Optional:
+    spotify — link to the album on Spotify
+              (Share > Copy link to album). If you leave
+              it out, the album links to a Spotify search.
   ═══════════════════════════════════════════════════
   */
   const albums = [
@@ -137,16 +145,19 @@
       title:  "Emilie Simon",
       artist: "Emilie Simon",
       cover:  "albumpics/0004400656302_600.jpg",
+      spotify: "https://open.spotify.com/album/0LBqnZ4gu82Ke7OkKzVDys",
     },
     {
       title:  "Végétal",
       artist: "Emilie Simon",
       cover:  "albumpics/ab67616d0000b2735d32dea5a181db56cc7eabbb.jpg",
+      spotify: "https://open.spotify.com/album/21vpRyFG0aHh0OC5WdYVbN",
     },
     {
       title:  "March of the Empress",
       artist: "Emilie Simon",
       cover:  "albumpics/ab67616d0000b273c896a7af05d4bb8b2dd15ccd.jpg",
+      spotify: "https://open.spotify.com/album/2QPoj716nIsNUNTzqrhc8B",
     },
     {
       title:  "Pauline Croze",
@@ -217,6 +228,7 @@
       title:  "Emmerdale",
       artist: "The Cardigans",
       cover:  "albumpics/CardigansEmmerdale.jpg",
+      spotify: "https://open.spotify.com/album/5HSUjEYLmSEsAo4DrkMxSE",
     },
     {
       title:  "Good Humor",
@@ -227,6 +239,7 @@
       title:  "Everybody Else Is Doing It, So Why Can't We?",
       artist: "The Cranberries",
       cover:  "albumpics/Cranberries_EverybodyElse.webp",
+      spotify: "https://open.spotify.com/album/4xIcI1EC3MoCNZWkhMjShN",
     },
     {
       title:  "Static & Silence",
@@ -348,13 +361,31 @@
       artist: "sodagreen",
       cover:  "albumpics/Sodagreen_IncomparableBeauty.jpg",
     },
+    {
+      title:  "Ultraviolence",
+      artist: "Lana Del Rey",
+      cover:  "albumpics/ab67616d00001e021624590458126fc8b8c64c2f.jpg",
+    },
+    {
+      title:  "Born to Die: The Paradise Edition",
+      artist: "Lana Del Rey",
+      cover:  "albumpics/0x1900-000000-80-0-0.jpg",
+    },
+    {
+      title:  "Expert in a Dying Field",
+      artist: "The Beths",
+      cover:  "albumpics/a1119979697_16.jpg",
+    },
   ];
 
   /* ── render ── */
   const grid = document.getElementById("grid");
-  albums.forEach(({ title, artist, cover }) => {
-    const el = document.createElement("div");
+  albums.forEach(({ title, artist, cover, spotify }) => {
+    const el = document.createElement("a");
     el.className = "album";
+    el.href = spotify || `https://open.spotify.com/search/${encodeURIComponent(`${title} ${artist}`)}/albums`;
+    el.target = "_blank";
+    el.rel = "noopener";
     el.innerHTML = `
       <img class="album-cover" src="${cover}" alt="${title} by ${artist}" loading="lazy">
       <span class="album-title">${title}</span>
