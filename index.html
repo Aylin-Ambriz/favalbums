@@ -46,8 +46,7 @@
     header p {
       margin-top: 0.75rem;
       font-size: 0.85rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: var(--ink-light);
     }
 
@@ -99,16 +98,6 @@
       margin-top: -0.3rem;
     }
 
-    /* ── Footer ── */
-    footer {
-      text-align: center;
-      padding: 2rem;
-      font-size: 0.75rem;
-      color: var(--rose-deep);
-      letter-spacing: 0.08em;
-      border-top: 1px solid var(--rose);
-    }
-
     @media (max-width: 480px) {
       .grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 1rem; }
       header { padding: 3rem 1.5rem 1.5rem; }
@@ -124,13 +113,12 @@
 
 <header>
   <h1>My Favorite Albums</h1>
+  <p>(in no particular order)</p>
 </header>
 
 <main>
   <div class="grid" id="grid"></div>
 </main>
-
-<footer>music I always come back to✦</footer>
 
 <script>
   /*
@@ -156,6 +144,26 @@
       cover:  "albumpics/ab67616d0000b2735d32dea5a181db56cc7eabbb.jpg",
     },
     {
+      title:  "March of the Empress",
+      artist: "Emilie Simon",
+      cover:  "albumpics/ab67616d0000b273c896a7af05d4bb8b2dd15ccd.jpg",
+    },
+    {
+      title:  "Pauline Croze",
+      artist: "Pauline Croze",
+      cover:  "albumpics/PaulineCroze_PaulineCroze.jpg",
+    },
+    {
+      title:  "Un bruit qui court",
+      artist: "Pauline Croze",
+      cover:  "albumpics/PaulineCroze_UnBruitQuiCourt.jpg",
+    },
+    {
+      title:  "Le Prix de l'Éden",
+      artist: "Pauline Croze",
+      cover:  "albumpics/PaulineCroze_LePrixDeLEden.jpg",
+    },
+    {
       title:  "Natalia Lafourcade",
       artist: "Natalia Lafourcade",
       cover:  "albumpics/ab67616d0000b273084d16eb374dd9be4dc1c0f3.jpg",
@@ -166,9 +174,124 @@
       cover:  "albumpics/0031139567_10.jpg",
     },
     {
+      title:  "Tokyo Sniper",
+      artist: "Ryusenkei",
+      cover:  "albumpics/ab67616d0000b2738872c759a9efc66624850732.jpg",
+    },
+    {
+      title:  "City Music",
+      artist: "Ryusenkei",
+      cover:  "albumpics/R-15445679-1591642369-7289.jpg",
+    },
+    {
+      title:  "The Two EPs",
+      artist: "Smokey & Miho",
+      cover:  "albumpics/smokeymiho.jpeg",
+    },
+    {
+      title:  "Clube da Esquina",
+      artist: "Milton Nascimento & Lô Borges",
+      cover:  "albumpics/fabe96069f45ee579b962f3acd8cd73945850e86.jpg",
+    },
+    {
+      title:  "Som, Sangue e Raça",
+      artist: "Dom Salvador e Abolição",
+      cover:  "albumpics/ab67616d0000b273747fec2526ad5cee79e926b3.jpg",
+    },
+    {
+      title:  "Elia y Elizabeth",
+      artist: "Elia y Elizabeth",
+      cover:  "albumpics/ab67616d0000b273190bf15cc51f6aad2329e2e6.jpg",
+    },
+    {
+      title:  "Cocktail",
+      artist: "Belanova",
+      cover:  "albumpics/Belanva_Cocktail.jpg",
+    },
+    {
+      title:  "Dulce Beat",
+      artist: "Belanova",
+      cover:  "albumpics/Belanova_Dulce_Beat.jpg",
+    },
+    {
+      title:  "Emmerdale",
+      artist: "The Cardigans",
+      cover:  "albumpics/CardigansEmmerdale.jpg",
+    },
+    {
+      title:  "Good Humor",
+      artist: "Saint Etienne",
+      cover:  "albumpics/Saint_Etienne_-_Good_Humor.png",
+    },
+    {
+      title:  "Everybody Else Is Doing It, So Why Can't We?",
+      artist: "The Cranberries",
+      cover:  "albumpics/Cranberries_EverybodyElse.webp",
+    },
+    {
+      title:  "Static & Silence",
+      artist: "The Sundays",
+      cover:  "albumpics/Sundays_StaticAndSilence.jpg",
+    },
+    {
+      title:  "Reading, Writing and Arithmetic",
+      artist: "The Sundays",
+      cover:  "albumpics/Sundays_ReadingWritingArithmetic.jpg",
+    },
+    {
+      title:  "Light as a Feather",
+      artist: "Chick Corea and Return to Forever",
+      cover:  "albumpics/LightAsAFeather.jpg",
+    },
+    {
+      title:  "Ciao! Baby",
+      artist: "The Marshmallow Kisses",
+      cover:  "albumpics/MarshmallowKisses_CiaoBaby.jpg",
+    },
+    {
+      title:  "Close to the Sun",
+      artist: "Stereo Venus",
+      cover:  "albumpics/StereoVenus_CloseToTheSun.jpg",
+    },
+    {
+      title:  "Milk & Cookies",
+      artist: "Oh! Penelope",
+      cover:  "albumpics/OhPenelope_MilkAndCookies.jpg",
+    },
+    {
       title:  "魅力がすごいよ",
       artist: "Gesu no Kiwami Otome",
       cover:  "albumpics/GesuMiryoku.jpg",
+    },
+    {
+      title:  "幸せが溢れたら",
+      artist: "indigo la End",
+      cover:  "albumpics/IndigoLaEnd_ShiawaseGaAfuretara.jpg",
+    },
+    {
+      title:  "MATOUSIC",
+      artist: "Anna Takeuchi",
+      cover:  "albumpics/ab67616d0000b273aae29105d831cbd370311757.jpg",
+    },
+    {
+      title:  "The Show",
+      artist: "Lucky Tapes",
+      cover:  "albumpics/LuckyTapes_TheShow.jpg",
+    },
+    {
+      title:  "So Far",
+      artist: "Omoinotake",
+      cover:  "albumpics/Omoinotake_SoFar.jpg",
+    },
+    {
+      title:  "ジェニーハイ",
+      artist: "Genie High",
+      cover:  "albumpics/51Pe6rG72KL._UF1000_1000_QL80_.jpg",
+    },
+    {
+      title:  "ジェニースター",
+      artist: "Genie High",
+      cover:  "albumpics/GenieHigh_GenieStar.jpg",
     },
     {
       title:  "In Return",
@@ -181,9 +304,49 @@
       cover:  "albumpics/LikeVines_HushSound.jpg",
     },
     {
-      title:  "The Two EPs",
-      artist: "Smokey & Miho",
-      cover:  "albumpics/smokeymiho.jpeg",
+      title:  "The Doors",
+      artist: "The Doors",
+      cover:  "albumpics/TheDoorsTheDoorsalbumcover.jpg",
+    },
+    {
+      title:  "Dire Straits",
+      artist: "Dire Straits",
+      cover:  "albumpics/DireStraits_DireStraits.jpg",
+    },
+    {
+      title:  "Brothers in Arms",
+      artist: "Dire Straits",
+      cover:  "albumpics/DS_Brothers_in_Arms.jpg",
+    },
+    {
+      title:  "For the first time",
+      artist: "Black Country, New Road",
+      cover:  "albumpics/BlackCountryNewRoad_ForTheFirstTime.jpg",
+    },
+    {
+      title:  "Big Calm",
+      artist: "Morcheeba",
+      cover:  "albumpics/Morcheeba_-_Big_Calm.jpg",
+    },
+    {
+      title:  "Fairyland in Reality",
+      artist: "F.I.R.",
+      cover:  "albumpics/F.I.R.-Fairyland_in_Reality_album_cover.jpg",
+    },
+    {
+      title:  "無限",
+      artist: "F.I.R.",
+      cover:  "albumpics/FIR_Unlimited.jpg",
+    },
+    {
+      title:  "七里香",
+      artist: "Jay Chou",
+      cover:  "albumpics/JayChou_CommonJasmineOrange.jpg",
+    },
+    {
+      title:  "無與倫比的美麗",
+      artist: "sodagreen",
+      cover:  "albumpics/Sodagreen_IncomparableBeauty.jpg",
     },
   ];
 
